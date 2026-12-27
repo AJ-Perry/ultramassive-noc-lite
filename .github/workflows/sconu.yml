@@ -1,0 +1,17 @@
+name: sconu (R11)
+on:
+  push:
+    paths: ['sdk/sconu/**', '.github/workflows/sconu.yml']
+  pull_request:
+    paths: ['sdk/sconu/**', '.github/workflows/sconu.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: node --test sdk/sconu/test/*.test.mjs
+      - run: node sdk/sconu/bench.mjs
