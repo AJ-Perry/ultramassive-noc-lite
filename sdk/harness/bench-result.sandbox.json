@@ -1,0 +1,12 @@
+{
+  "label": "SIMULATED SANDBOX",
+  "node": "v22.24.0",
+  "decisions": 50000,
+  "totalMs": 424.9,
+  "usPerDecision": 8.5,
+  "counts": {
+    "BOUNDARY_BREACH_PREVENTED": 20026,
+    "ROUTE": 26315,
+    "NO_CAPABLE_GATEWAY": 3659
+  }
+}
