@@ -1,0 +1,43 @@
+{
+  "label": "SIMULATED SANDBOX (CPU numeric model)",
+  "samples": 150,
+  "splits": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "params": 180224,
+  "modes": {
+    "fp32": {
+      "weightBytes": 720896,
+      "tokenChangesAcrossSplits": 0,
+      "anyBitChangesAcrossSplits": 1,
+      "greedyAgreesWithFp64": 1,
+      "maxSplitDivergenceRel": 6.696e-7,
+      "maxErrorVsFp64Rel": 5.812e-7,
+      "minCosineToFp64": 1,
+      "cpuMs": 491
+    },
+    "bf16": {
+      "weightBytes": 360448,
+      "tokenChangesAcrossSplits": 0,
+      "anyBitChangesAcrossSplits": 0.06666666666666667,
+      "greedyAgreesWithFp64": 0.9733333333333334,
+      "maxSplitDivergenceRel": 0.003209,
+      "maxErrorVsFp64Rel": 0.008121,
+      "minCosineToFp64": 0.999974,
+      "cpuMs": 9179
+    },
+    "layercast": {
+      "weightBytes": 360448,
+      "tokenChangesAcrossSplits": 0,
+      "anyBitChangesAcrossSplits": 1,
+      "greedyAgreesWithFp64": 1,
+      "maxSplitDivergenceRel": 7.054e-7,
+      "maxErrorVsFp64Rel": 0.005078,
+      "minCosineToFp64": 0.999991,
+      "cpuMs": 9077
+    }
+  }
+}

@@ -1,0 +1,17 @@
+name: layercast (R3)
+on:
+  push:
+    paths: ['sdk/layercast/**', '.github/workflows/layercast.yml']
+  pull_request:
+    paths: ['sdk/layercast/**', '.github/workflows/layercast.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: node --test sdk/layercast/test/*.test.mjs
+      - run: node sdk/layercast/bench.mjs 60
