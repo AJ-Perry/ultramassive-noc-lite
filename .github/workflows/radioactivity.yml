@@ -1,0 +1,17 @@
+name: radioactivity (R13)
+on:
+  push:
+    paths: ['sdk/radioactivity/**', '.github/workflows/radioactivity.yml']
+  pull_request:
+    paths: ['sdk/radioactivity/**', '.github/workflows/radioactivity.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: node --test sdk/radioactivity/test/*.test.mjs
+      - run: node sdk/radioactivity/bench.mjs
