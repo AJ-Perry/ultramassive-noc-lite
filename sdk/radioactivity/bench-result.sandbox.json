@@ -1,0 +1,83 @@
+{
+  "label": "SIMULATED SANDBOX",
+  "zStar": 4,
+  "gamma": 0.25,
+  "reps": 100,
+  "rows": [
+    {
+      "sampledTokens": 2000,
+      "eps": 0,
+      "tripRate": 0
+    },
+    {
+      "sampledTokens": 2000,
+      "eps": 0.01,
+      "tripRate": 0
+    },
+    {
+      "sampledTokens": 2000,
+      "eps": 0.03,
+      "tripRate": 0.05
+    },
+    {
+      "sampledTokens": 2000,
+      "eps": 0.05,
+      "tripRate": 0.42
+    },
+    {
+      "sampledTokens": 2000,
+      "eps": 0.1,
+      "tripRate": 1
+    },
+    {
+      "sampledTokens": 4000,
+      "eps": 0,
+      "tripRate": 0
+    },
+    {
+      "sampledTokens": 4000,
+      "eps": 0.01,
+      "tripRate": 0
+    },
+    {
+      "sampledTokens": 4000,
+      "eps": 0.03,
+      "tripRate": 0.18
+    },
+    {
+      "sampledTokens": 4000,
+      "eps": 0.05,
+      "tripRate": 0.94
+    },
+    {
+      "sampledTokens": 4000,
+      "eps": 0.1,
+      "tripRate": 1
+    },
+    {
+      "sampledTokens": 16000,
+      "eps": 0,
+      "tripRate": 0
+    },
+    {
+      "sampledTokens": 16000,
+      "eps": 0.01,
+      "tripRate": 0.01
+    },
+    {
+      "sampledTokens": 16000,
+      "eps": 0.03,
+      "tripRate": 1
+    },
+    {
+      "sampledTokens": 16000,
+      "eps": 0.05,
+      "tripRate": 1
+    },
+    {
+      "sampledTokens": 16000,
+      "eps": 0.1,
+      "tripRate": 1
+    }
+  ]
+}
