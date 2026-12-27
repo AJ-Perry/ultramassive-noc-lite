@@ -1,0 +1,34 @@
+{
+  "label": "SIMULATED SANDBOX",
+  "alpha": 0.05,
+  "hitlAlpha": 0.01,
+  "calibrationSize": 499,
+  "trials": 20000,
+  "rows": [
+    {
+      "shiftBps": 0,
+      "escalatedRate": 0.05,
+      "hitlRate": 0.0098
+    },
+    {
+      "shiftBps": 500,
+      "escalatedRate": 0.1432,
+      "hitlRate": 0.0449
+    },
+    {
+      "shiftBps": 1000,
+      "escalatedRate": 0.3088,
+      "hitlRate": 0.1379
+    },
+    {
+      "shiftBps": 2000,
+      "escalatedRate": 0.7416,
+      "hitlRate": 0.5205
+    },
+    {
+      "shiftBps": 3000,
+      "escalatedRate": 0.9635,
+      "hitlRate": 0.8757
+    }
+  ]
+}
