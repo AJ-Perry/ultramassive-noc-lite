@@ -1,0 +1,428 @@
+[
+ {
+  "v": "um-evidence/1",
+  "seq": 1,
+  "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "producer": "spiffe://example.org/ns/are/sa/gate",
+  "controls": [
+   {
+    "fw": "EU-AI-ACT",
+    "id": "Art.12(1)",
+    "why": "automatic recording of events over the system's lifetime"
+   },
+   {
+    "fw": "EU-AI-ACT",
+    "id": "Art.26(6)",
+    "why": "deployer keeps automatically generated logs >= 6 months (WORM retention)"
+   },
+   {
+    "fw": "ISO-42001",
+    "id": "A.6.2.8",
+    "why": "event log recording for the operation phase"
+   },
+   {
+    "fw": "ISO-42001",
+    "id": "A.6.2.6",
+    "why": "AI system operation and monitoring"
+   },
+   {
+    "fw": "NIST-AI-RMF",
+    "id": "MANAGE-4.1",
+    "why": "post-deployment monitoring in place"
+   },
+   {
+    "fw": "OMB-M-25-21",
+    "id": "4(b)(iii)",
+    "why": "ongoing monitoring of high-impact AI"
+   }
+  ],
+  "mapping_key": "tool_call",
+  "event": {
+   "class_uid": 6003,
+   "class_name": "API Activity",
+   "category_uid": 6,
+   "activity_id": 1,
+   "type_uid": 600301,
+   "severity_id": 1,
+   "status_id": 1,
+   "time": 1798400000000,
+   "message": "ALLOW",
+   "metadata": {
+    "version": "1.10.0",
+    "product": {
+     "name": "A.R.E.",
+     "vendor_name": "UltraMassive ASR Corp"
+    },
+    "tenant_uid": "tenant-a",
+    "profiles": []
+   },
+   "actor": {
+    "user": {
+     "uid": "spiffe://example.org/ns/agents/sa/agent-a",
+     "type": "Service"
+    }
+   },
+   "unmapped": {
+    "reasons": [],
+    "args_sha256": "abababababababababababababababababababababababababababababababab",
+    "note": "naïve – ü"
+   },
+   "api": {
+    "operation": "tools/call fetch/fetch_url",
+    "service": {
+     "name": "fetch"
+    }
+   }
+  },
+  "hash": "a11f27c1e993c2372612d623bd9b1041a7a80f2d347ea0cbf332e3166f961b47"
+ },
+ {
+  "v": "um-evidence/1",
+  "seq": 2,
+  "prev_hash": "a11f27c1e993c2372612d623bd9b1041a7a80f2d347ea0cbf332e3166f961b47",
+  "producer": "spiffe://example.org/ns/are/sa/gate",
+  "controls": [
+   {
+    "fw": "EU-AI-ACT",
+    "id": "Art.12(1)",
+    "why": "automatic recording of events over the system's lifetime"
+   },
+   {
+    "fw": "EU-AI-ACT",
+    "id": "Art.26(6)",
+    "why": "deployer keeps automatically generated logs >= 6 months (WORM retention)"
+   },
+   {
+    "fw": "ISO-42001",
+    "id": "A.6.2.8",
+    "why": "event log recording for the operation phase"
+   },
+   {
+    "fw": "ISO-42001",
+    "id": "A.6.2.6",
+    "why": "AI system operation and monitoring"
+   },
+   {
+    "fw": "NIST-AI-RMF",
+    "id": "MANAGE-4.1",
+    "why": "post-deployment monitoring in place"
+   },
+   {
+    "fw": "OMB-M-25-21",
+    "id": "4(b)(iii)",
+    "why": "ongoing monitoring of high-impact AI"
+   }
+  ],
+  "mapping_key": "tool_call",
+  "event": {
+   "class_uid": 6003,
+   "class_name": "API Activity",
+   "category_uid": 6,
+   "activity_id": 1,
+   "type_uid": 600301,
+   "severity_id": 1,
+   "status_id": 1,
+   "time": 1798400000001,
+   "message": "ALLOW",
+   "metadata": {
+    "version": "1.10.0",
+    "product": {
+     "name": "A.R.E.",
+     "vendor_name": "UltraMassive ASR Corp"
+    },
+    "tenant_uid": "tenant-a",
+    "profiles": []
+   },
+   "actor": {
+    "user": {
+     "uid": "spiffe://example.org/ns/agents/sa/agent-a",
+     "type": "Service"
+    }
+   },
+   "unmapped": {
+    "reasons": [],
+    "args_sha256": "abababababababababababababababababababababababababababababababab",
+    "note": "naïve – ü"
+   },
+   "api": {
+    "operation": "tools/call fetch/fetch_url",
+    "service": {
+     "name": "fetch"
+    }
+   }
+  },
+  "hash": "efaa651dc6c1d15ec881029fb8b6b617ea3b0f9deefd8c71a724d287349c96fc"
+ },
+ {
+  "v": "um-evidence/1",
+  "seq": 3,
+  "prev_hash": "efaa651dc6c1d15ec881029fb8b6b617ea3b0f9deefd8c71a724d287349c96fc",
+  "producer": "spiffe://example.org/ns/are/sa/gate",
+  "controls": [
+   {
+    "fw": "EU-AI-ACT",
+    "id": "Art.15(5)",
+    "why": "resilience against attempts to alter use or behaviour by exploiting vulnerabilities"
+   },
+   {
+    "fw": "NIST-AI-RMF",
+    "id": "MEASURE-2.7",
+    "why": "security and resilience evaluated and documented"
+   }
+  ],
+  "mapping_key": "tool_call_denied",
+  "event": {
+   "class_uid": 6003,
+   "class_name": "API Activity",
+   "category_uid": 6,
+   "activity_id": 1,
+   "type_uid": 600301,
+   "severity_id": 3,
+   "status_id": 2,
+   "time": 1798400000002,
+   "message": "DENY",
+   "metadata": {
+    "version": "1.10.0",
+    "product": {
+     "name": "A.R.E.",
+     "vendor_name": "UltraMassive ASR Corp"
+    },
+    "tenant_uid": "tenant-a",
+    "profiles": []
+   },
+   "actor": {
+    "user": {
+     "uid": "spiffe://example.org/ns/agents/sa/agent-a",
+     "type": "Service"
+    }
+   },
+   "unmapped": {
+    "reasons": [
+     "URL_PRIVATE_ADDRESS"
+    ],
+    "args_sha256": "abababababababababababababababababababababababababababababababab",
+    "note": "naïve – ü"
+   },
+   "api": {
+    "operation": "tools/call fetch/fetch_url",
+    "service": {
+     "name": "fetch"
+    }
+   }
+  },
+  "hash": "2f3b91a3c53a685ef3285e9db7fcf1c8bdbcec3a454f8c5b7d773ea38df8125a"
+ },
+ {
+  "v": "um-evidence/1",
+  "seq": 4,
+  "prev_hash": "2f3b91a3c53a685ef3285e9db7fcf1c8bdbcec3a454f8c5b7d773ea38df8125a",
+  "producer": "spiffe://example.org/ns/are/sa/gate",
+  "controls": [
+   {
+    "fw": "EU-AI-ACT",
+    "id": "Art.12(1)",
+    "why": "automatic recording of events over the system's lifetime"
+   },
+   {
+    "fw": "EU-AI-ACT",
+    "id": "Art.26(6)",
+    "why": "deployer keeps automatically generated logs >= 6 months (WORM retention)"
+   },
+   {
+    "fw": "ISO-42001",
+    "id": "A.6.2.8",
+    "why": "event log recording for the operation phase"
+   },
+   {
+    "fw": "ISO-42001",
+    "id": "A.6.2.6",
+    "why": "AI system operation and monitoring"
+   },
+   {
+    "fw": "NIST-AI-RMF",
+    "id": "MANAGE-4.1",
+    "why": "post-deployment monitoring in place"
+   },
+   {
+    "fw": "OMB-M-25-21",
+    "id": "4(b)(iii)",
+    "why": "ongoing monitoring of high-impact AI"
+   }
+  ],
+  "mapping_key": "tool_call",
+  "event": {
+   "class_uid": 6003,
+   "class_name": "API Activity",
+   "category_uid": 6,
+   "activity_id": 1,
+   "type_uid": 600301,
+   "severity_id": 1,
+   "status_id": 1,
+   "time": 1798400000003,
+   "message": "ALLOW",
+   "metadata": {
+    "version": "1.10.0",
+    "product": {
+     "name": "A.R.E.",
+     "vendor_name": "UltraMassive ASR Corp"
+    },
+    "tenant_uid": "tenant-a",
+    "profiles": []
+   },
+   "actor": {
+    "user": {
+     "uid": "spiffe://example.org/ns/agents/sa/agent-a",
+     "type": "Service"
+    }
+   },
+   "unmapped": {
+    "reasons": [],
+    "args_sha256": "abababababababababababababababababababababababababababababababab",
+    "note": "naïve – ü"
+   },
+   "api": {
+    "operation": "tools/call fetch/fetch_url",
+    "service": {
+     "name": "fetch"
+    }
+   }
+  },
+  "hash": "2431b8e170f621b60430fd8afa14c18043cd50dadd228cf17f3f896a9fef0121"
+ },
+ {
+  "v": "um-evidence/1",
+  "seq": 5,
+  "prev_hash": "2431b8e170f621b60430fd8afa14c18043cd50dadd228cf17f3f896a9fef0121",
+  "producer": "spiffe://example.org/ns/are/sa/gate",
+  "controls": [
+   {
+    "fw": "EU-AI-ACT",
+    "id": "Art.12(1)",
+    "why": "automatic recording of events over the system's lifetime"
+   },
+   {
+    "fw": "EU-AI-ACT",
+    "id": "Art.26(6)",
+    "why": "deployer keeps automatically generated logs >= 6 months (WORM retention)"
+   },
+   {
+    "fw": "ISO-42001",
+    "id": "A.6.2.8",
+    "why": "event log recording for the operation phase"
+   },
+   {
+    "fw": "ISO-42001",
+    "id": "A.6.2.6",
+    "why": "AI system operation and monitoring"
+   },
+   {
+    "fw": "NIST-AI-RMF",
+    "id": "MANAGE-4.1",
+    "why": "post-deployment monitoring in place"
+   },
+   {
+    "fw": "OMB-M-25-21",
+    "id": "4(b)(iii)",
+    "why": "ongoing monitoring of high-impact AI"
+   }
+  ],
+  "mapping_key": "tool_call",
+  "event": {
+   "class_uid": 6003,
+   "class_name": "API Activity",
+   "category_uid": 6,
+   "activity_id": 1,
+   "type_uid": 600301,
+   "severity_id": 1,
+   "status_id": 1,
+   "time": 1798400000004,
+   "message": "ALLOW",
+   "metadata": {
+    "version": "1.10.0",
+    "product": {
+     "name": "A.R.E.",
+     "vendor_name": "UltraMassive ASR Corp"
+    },
+    "tenant_uid": "tenant-a",
+    "profiles": []
+   },
+   "actor": {
+    "user": {
+     "uid": "spiffe://example.org/ns/agents/sa/agent-a",
+     "type": "Service"
+    }
+   },
+   "unmapped": {
+    "reasons": [],
+    "args_sha256": "abababababababababababababababababababababababababababababababab",
+    "note": "naïve – ü"
+   },
+   "api": {
+    "operation": "tools/call fetch/fetch_url",
+    "service": {
+     "name": "fetch"
+    }
+   }
+  },
+  "hash": "010a14c8a9b39b8803dafa2c5c6e59e43f3926a255be6e999cc436ee59d6e9d9"
+ },
+ {
+  "v": "um-evidence/1",
+  "seq": 6,
+  "prev_hash": "010a14c8a9b39b8803dafa2c5c6e59e43f3926a255be6e999cc436ee59d6e9d9",
+  "producer": "spiffe://example.org/ns/are/sa/gate",
+  "controls": [
+   {
+    "fw": "EU-AI-ACT",
+    "id": "Art.15(5)",
+    "why": "resilience against attempts to alter use or behaviour by exploiting vulnerabilities"
+   },
+   {
+    "fw": "NIST-AI-RMF",
+    "id": "MEASURE-2.7",
+    "why": "security and resilience evaluated and documented"
+   }
+  ],
+  "mapping_key": "tool_call_denied",
+  "event": {
+   "class_uid": 6003,
+   "class_name": "API Activity",
+   "category_uid": 6,
+   "activity_id": 1,
+   "type_uid": 600301,
+   "severity_id": 3,
+   "status_id": 2,
+   "time": 1798400000005,
+   "message": "DENY",
+   "metadata": {
+    "version": "1.10.0",
+    "product": {
+     "name": "A.R.E.",
+     "vendor_name": "UltraMassive ASR Corp"
+    },
+    "tenant_uid": "tenant-a",
+    "profiles": []
+   },
+   "actor": {
+    "user": {
+     "uid": "spiffe://example.org/ns/agents/sa/agent-a",
+     "type": "Service"
+    }
+   },
+   "unmapped": {
+    "reasons": [
+     "URL_PRIVATE_ADDRESS"
+    ],
+    "args_sha256": "abababababababababababababababababababababababababababababababab",
+    "note": "naïve – ü"
+   },
+   "api": {
+    "operation": "tools/call fetch/fetch_url",
+    "service": {
+     "name": "fetch"
+    }
+   }
+  },
+  "hash": "eb3d3d743cb4ab8139c5e625e8846e1d5c85bb7f209b2c44431ec57c23bae23e"
+ }
+]

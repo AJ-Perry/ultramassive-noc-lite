@@ -13,6 +13,7 @@ flowchart LR
     HN["harness<br/>Ωgeo → UM-ECON-3 → EEOC → tier (R14)"]
     RA["radioactivity<br/>6th filter signal (R13)"]
     LC["layercast<br/>BF16 store, FP32 compute (R3)"]
+    CT["control<br/>quarantine, rollback, evidence"]
   end
   SC -. "Π/N calibrator (04 CONFORMAL)" .-> ARE["A.R.E. routing"]
   HN -. "guard loop" .-> ARE
@@ -20,6 +21,8 @@ flowchart LR
   RA -. "pre-admission screen" .-> NOC["NOC Autologous Filter"]
   LC -. "serving precision" .-> GW["12 gateways"]
   ARE --> GW
+  CT -. "quarantine / rollback API" .-> ARE
+  CT -. "verify evidence chain" .-> APX
 ```
 
 Dotted arrows are not wired yet. Details and labels are in each module's README.
