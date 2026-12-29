@@ -24,3 +24,12 @@ Results go to `gate/out/<time>/` with a SHA256SUMS file. Nothing is sent anywher
 On a CPU-only machine the LayerCast throughput check fails, because the per-layer
 upcast costs more than it saves there. The paper also reports no speedup, so the
 GPU result decides this item.
+
+## AMD Radeon Pro W5500 (RDNA1)
+
+AMD's main ROCm releases don't support RDNA1. To try anyway, run
+`bash gate/setup-rocm-w5500.sh` first. It installs AMD's nightly PyTorch for
+gfx1012 from TheRock into `gate/.venv` only, then checks that the GPUs are visible.
+AMD warns that nightly builds may be unstable and that a listed target may still
+fail at runtime. The gate runner uses `gate/.venv` automatically when it exists.
+W5500 numbers are a local proxy, not the fleet's GPUs.
