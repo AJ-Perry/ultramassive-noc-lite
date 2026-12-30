@@ -25,6 +25,11 @@ On a CPU-only machine the LayerCast throughput check fails, because the per-laye
 upcast costs more than it saves there. The paper also reports no speedup, so the
 GPU result decides this item.
 
+## Windows
+
+In PowerShell from the repo root: `./gate/run-phase1-gate.ps1` (same arguments).
+For the W5500s, run `./gate/setup-rocm-w5500.ps1` first.
+
 ## AMD Radeon Pro W5500 (RDNA1)
 
 AMD's main ROCm releases don't support RDNA1. To try anyway, run

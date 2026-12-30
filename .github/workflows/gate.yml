@@ -1,0 +1,28 @@
+name: gate runner (P1)
+on:
+  push:
+    paths: ['gate/**', '.github/workflows/gate.yml']
+  pull_request:
+    paths: ['gate/**', '.github/workflows/gate.yml']
+permissions:
+  contents: read
+jobs:
+  smoke:
+    # Checks that the runner works on Linux and Windows, on CPU. A CPU run is
+    # SIMULATED SANDBOX; the throughput tolerance is opened so the job tests
+    # the runner itself, not the gate verdict.
+    strategy:
+      matrix: { os: [ubuntu-latest, windows-latest] }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - if: runner.os == 'Linux'
+        run: bash gate/run-phase1-gate.sh --d 128 --layers 2 --vocab 512 --rows 16 --iters 3 --throughput-tolerance 1.0
+      - if: runner.os == 'Windows'
+        shell: pwsh
+        run: ./gate/run-phase1-gate.ps1 --d 128 --layers 2 --vocab 512 --rows 16 --iters 3 --throughput-tolerance 1.0
