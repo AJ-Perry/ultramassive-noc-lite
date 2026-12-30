@@ -7,9 +7,10 @@ New-Item -ItemType Directory -Force -Path $out | Out-Null
 $status = 0
 $py = 'python'; if (Test-Path 'gate\.venv\Scripts\python.exe') { $py = 'gate\.venv\Scripts\python.exe' }
 foreach ($e in 'harness','sconu','radioactivity','layercast') {
-  $files = Get-ChildItem "sdk\$e\test\*.test.mjs" | ForEach-Object { $_.FullName }
-  node --test @files *> (Join-Path $out "$e-tests.txt")
-  if ($LASTEXITCODE -eq 0) { "PASS  $e tests" } else { "FAIL  $e tests"; $status = 1 }
+  $files = @(Get-ChildItem "sdk\$e\test\*.test.mjs" | ForEach-Object { $_.FullName })
+  $log = Join-Path $out "$e-tests.txt"
+  & node --test $files *> $log
+  if ($LASTEXITCODE -eq 0) { "PASS  $e tests" } else { "FAIL  $e tests"; Get-Content $log -Tail 20; $status = 1 }
 }
 node sdk\sconu\bench.mjs | Out-File -Encoding utf8 (Join-Path $out 'sconu-bench.json')
 $b = Get-Content (Join-Path $out 'sconu-bench.json') -Raw | ConvertFrom-Json
